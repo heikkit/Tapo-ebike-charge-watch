@@ -1,0 +1,11 @@
+# Tapo P110 smart plug — local IP address
+ip=192.168.1.x
+
+# Tapo account credentials (same account as the Tapo mobile app)
+email=your@email.com
+password=your_tapo_password
+
+# Pushover notifications — leave blank to disable
+# Sign up at https://pushover.net, create an app to get both keys
+pushover_user_key=
+pushover_app_token=

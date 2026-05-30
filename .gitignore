@@ -1,0 +1,6 @@
+config.txt
+logs/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/

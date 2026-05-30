@@ -1,0 +1,15 @@
+[Unit]
+Description=Ebike charge watcher
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=hexus
+WorkingDirectory=/home/hexus/ebike
+ExecStart=/usr/bin/python3 -u /home/hexus/ebike/ebike_charge_watch.py
+Restart=on-failure
+RestartSec=60
+
+[Install]
+WantedBy=multi-user.target
